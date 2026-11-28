@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FALKÉP – Falnyomtatás közvetlenül a falra | Egyedi falgrafika</title>
+  <meta name="description" content="Egyedi grafika, fotó vagy logó közvetlenül a falra nyomtatva. UV-tintás falnyomtatás otthonokba, irodákba, éttermekbe – gyorsan, tisztán, tartósan.">
+  <meta property="og:title" content="FALKÉP – Falnyomtatás közvetlenül a falra">
+  <meta property="og:description" content="Egyedi grafika, fotó vagy logó közvetlenül a falra nyomtatva – órák alatt, festői pontossággal.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1787410992145-7d2bd0518c32?auto=format&fit=crop&w=1200&q=80">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23111'/><rect x='7' y='8' width='4' height='16' fill='%2300b8d9'/><rect x='14' y='8' width='4' height='16' fill='%23e6007e'/><rect x='21' y='8' width='4' height='16' fill='%23ffd400'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ FEJLÉC ============ -->
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="#top" class="logo" aria-label="FALKÉP főoldal">
+      <span class="logo__mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      FALKÉP
+    </a>
+    <nav class="nav__links" aria-label="Fő navigáció">
+      <a href="#szolgaltatasok">Szolgáltatások</a>
+      <a href="#munkaink">Munkáink</a>
+      <a href="#folyamat">Folyamat</a>
+      <a href="#arak">Árak</a>
+      <a href="#gyik">GYIK</a>
+      <a href="#kapcsolat">Kapcsolat</a>
+    </nav>
+    <div class="nav__cta">
+      <a href="tel:+36301234567" class="nav__phone">+36 30 123 4567</a>
+      <a href="#kapcsolat" class="btn btn--small">Ajánlatkérés</a>
+      <button class="nav__burger" aria-label="Menü megnyitása" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="container hero__grid">
+    <div class="hero__text">
+      <p class="eyebrow reveal">Falnyomtatás · UV-tinta · Bármilyen grafika</p>
+      <h1 class="hero__title reveal">A falad<br>legyen <em>a&nbsp;vászon.</em></h1>
+      <p class="hero__lead reveal">Fotó, illusztráció vagy logó, közvetlenül a falra nyomtatva. Nincs tapéta, nincs matrica, nincs napokig tartó festés. Pár óra alatt kész, és rögtön használható.</p>
+      <div class="hero__actions reveal">
+        <a href="#kapcsolat" class="btn">Ingyenes ajánlatot kérek</a>
+        <a href="#munkaink" class="btn btn--ghost">Munkáink megtekintése</a>
+      </div>
+      <ul class="hero__facts reveal">
+        <li><strong>1 perc</strong><span>alatt szárad</span></li>
+        <li><strong>≈ 2 m²</strong><span>óránként</span></li>
+        <li><strong>0</strong><span>kosz és szag</span></li>
+      </ul>
+    </div>
+
+    <!-- Látványelem: a "nyomtatófej" végigfut a képen, és színesre nyomtatja -->
+    <div class="hero__visual reveal">
+      <div class="printframe" id="printframe">
+        <img src="https://images.unsplash.com/photo-1787410992145-7d2bd0518c32?auto=format&fit=crop&w=1200&q=80" alt="Dzsungel motívumú falkép egy lépcsőház falán" class="printframe__base">
+        <div class="printframe__ink">
+          <img src="https://images.unsplash.com/photo-1787410992145-7d2bd0518c32?auto=format&fit=crop&w=1200&q=80" alt="" aria-hidden="true">
+        </div>
+        <div class="printframe__head" aria-hidden="true"><span></span></div>
+        <div class="printframe__badge"><span class="dot"></span> Nyomtatás folyamatban… <b id="printPct">0%</b></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Nappalik</span><span>Irodák</span><span>Éttermek</span><span>Gyerekszobák</span><span>Hotelek</span><span>Üzletek</span><span>Edzőtermek</span><span>Iskolák</span><span>Logófalak</span><span>Homlokzatok</span>
+      <span>Nappalik</span><span>Irodák</span><span>Éttermek</span><span>Gyerekszobák</span><span>Hotelek</span><span>Üzletek</span><span>Edzőtermek</span><span>Iskolák</span><span>Logófalak</span><span>Homlokzatok</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MI EZ / ÖSSZEHASONLÍTÁS ============ -->
+<section class="section" id="mi-ez">
+  <div class="container split">
+    <div class="split__head">
+      <p class="eyebrow reveal">Mi a falnyomtatás?</p>
+      <h2 class="reveal">Egy robot, ami <em>festő&shy;pontossággal</em> dolgozik.</h2>
+      <p class="muted reveal">A falnyomtató gép függőlegesen, sávonként viszi fel a tintát egyenesen a falra. Az UV-fény a festéket azonnal megszilárdítja, így a kép éles, nem folyik meg és nem kell száradásra várni. Bármit kinyomtatunk, amit egy képernyőn látni lehet.</p>
+    </div>
+
+    <div class="compare reveal" role="table" aria-label="Falnyomtatás összehasonlítása más megoldásokkal">
+      <div class="compare__row compare__row--head" role="row">
+        <span role="columnheader"></span>
+        <span role="columnheader" class="is-us">Falnyomtatás</span>
+        <span role="columnheader">Tapéta / matrica</span>
+        <span role="columnheader">Kézi festés</span>
+      </div>
+      <div class="compare__row" role="row"><span role="cell">Elkészülési idő</span><span role="cell" class="is-us">Néhány óra</span><span role="cell">1–2 nap</span><span role="cell">Napok, hetek</span></div>
+      <div class="compare__row" role="row"><span role="cell">Fotóminőségű részletek</span><span role="cell" class="is-us">✓</span><span role="cell">✓</span><span role="cell">Korlátozott</span></div>
+      <div class="compare__row" role="row"><span role="cell">Nincs illesztés, buborék, leválás</span><span role="cell" class="is-us">✓</span><span role="cell">—</span><span role="cell">✓</span></div>
+      <div class="compare__row" role="row"><span role="cell">Tégla, beton, fa, üveg</span><span role="cell" class="is-us">✓</span><span role="cell">—</span><span role="cell">Részben</span></div>
+      <div class="compare__row" role="row"><span role="cell">Kiszámítható ár</span><span role="cell" class="is-us">✓</span><span role="cell">✓</span><span role="cell">—</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SZOLGÁLTATÁSOK / KINEK ============ -->
+<section class="section section--tint" id="szolgaltatasok">
+  <div class="container">
+    <div class="section__head">
+      <p class="eyebrow reveal">Szolgáltatások</p>
+      <h2 class="reveal">Minden térnek <em>más</em> a története.</h2>
+      <p class="muted reveal">Magánszemélyeknek és cégeknek egyaránt dolgozunk, egyetlen logótól a teljes falfelületig.</p>
+    </div>
+
+    <div class="cards">
+      <article class="card reveal">
+        <div class="card__img"><img loading="lazy" src="https://images.unsplash.com/photo-1735469078541-d1cbe9194962?auto=format&fit=crop&w=800&q=75" alt="Nappali téglafallal"></div>
+        <div class="card__body"><span class="card__num">01</span><h3>Otthon</h3><p>Nappali, hálószoba, konyha vagy lépcsőház. Saját fotó, kedvenc táj vagy egy műalkotás a falon.</p></div>
+      </article>
+      <article class="card reveal">
+        <div class="card__img"><img loading="lazy" src="https://images.unsplash.com/photo-1763478958800-3a2a6321f645?auto=format&fit=crop&w=800&q=75" alt="Gyerekszoba"></div>
+        <div class="card__body"><span class="card__num">02</span><h3>Gyerekszoba</h3><p>Mesefigurák, állatok, térképek. Biztonságos, szagmentes tinta, a szoba akár aznap este használható.</p></div>
+      </article>
+      <article class="card reveal">
+        <div class="card__img"><img loading="lazy" src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=800&q=75" alt="Modern iroda"></div>
+        <div class="card__body"><span class="card__num">03</span><h3>Iroda &amp; márka</h3><p>Logófal, értékek, arculati grafika. Munkaidőn kívül is dolgozunk, hogy ne zavarjuk a csapatot.</p></div>
+      </article>
+      <article class="card reveal">
+        <div class="card__img"><img loading="lazy" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=75" alt="Étterem belső tere"></div>
+        <div class="card__body"><span class="card__num">04</span><h3>Vendéglátás</h3><p>Éttermek, kávézók, bárok. Egy fal, amit a vendégek lefotóznak és megosztanak.</p></div>
+      </article>
+      <article class="card reveal">
+        <div class="card__img"><img loading="lazy" src="https://images.unsplash.com/photo-1758448500688-3ababa93fd67?auto=format&fit=crop&w=800&q=75" alt="Hotel lobby"></div>
+        <div class="card__body"><span class="card__num">05</span><h3>Hotel &amp; üzlet</h3><p>Recepció, folyosók, kirakat és üzlettér. Egységes, prémium hatás rövid leállással.</p></div>
+      </article>
+      <article class="card reveal">
+        <div class="card__img"><img loading="lazy" src="https://images.unsplash.com/photo-1767294275895-1a1c39ef53c9?auto=format&fit=crop&w=800&q=75" alt="Színes falkép közösségi térben"></div>
+        <div class="card__body"><span class="card__num">06</span><h3>Közösségi terek</h3><p>Iskolák, óvodák, edzőtermek, rendelők. Tartós, tisztítható felület intenzív használatra.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FELÜLETEK ============ -->
+<section class="section" id="feluletek">
+  <div class="container">
+    <div class="section__head section__head--row">
+      <div>
+        <p class="eyebrow reveal">Felületek</p>
+        <h2 class="reveal">Nem csak <em>sima falra.</em></h2>
+      </div>
+      <p class="muted reveal">Festett fal, vakolat, tégla, beton, fa, üveg vagy fém. Színes vagy sötét alapon fehér alányomással dolgozunk, így a színek ott is élénkek maradnak.</p>
+    </div>
+    <div class="surfaces">
+      <figure class="surface reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1604147706283-d7119b5b822c?auto=format&fit=crop&w=600&q=70" alt="Festett vakolt fal"><figcaption>Festett fal &amp; vakolat</figcaption></figure>
+      <figure class="surface reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1495578942200-c5f5d2137def?auto=format&fit=crop&w=600&q=70" alt="Téglafal"><figcaption>Tégla</figcaption></figure>
+      <figure class="surface reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1762087483788-08334b128216?auto=format&fit=crop&w=600&q=70" alt="Betonfal"><figcaption>Beton</figcaption></figure>
+      <figure class="surface reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1768591189203-8c05a55a36f5?auto=format&fit=crop&w=600&q=70" alt="Fafelület"><figcaption>Fa &amp; bútorlap</figcaption></figure>
+      <figure class="surface reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1584384689201-e0bcbe2c7f1d?auto=format&fit=crop&w=600&q=70" alt="Üvegfelület"><figcaption>Üveg &amp; tükör</figcaption></figure>
+      <figure class="surface reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1766340744738-0c3355ea9879?auto=format&fit=crop&w=600&q=70" alt="Fémfelület"><figcaption>Fém</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MUNKÁINK ============ -->
+<section class="section section--dark" id="munkaink">
+  <div class="container">
+    <div class="section__head section__head--row">
+      <div>
+        <p class="eyebrow reveal">Munkáink</p>
+        <h2 class="reveal">Falak, amik <em>beszélnek.</em></h2>
+      </div>
+      <div class="filters reveal" role="tablist" aria-label="Munkák szűrése">
+        <button class="filter is-active" data-filter="all">Összes</button>
+        <button class="filter" data-filter="otthon">Otthon</button>
+        <button class="filter" data-filter="uzlet">Üzleti</button>
+        <button class="filter" data-filter="vendeglatas">Vendéglátás</button>
+        <button class="filter" data-filter="kulter">Kültér</button>
+      </div>
+    </div>
+
+    <!-- Saját képeidet ide cseréld: src = images/munka-01.jpg stb. -->
+    <div class="gallery" id="gallery">
+      <figure class="gallery__item gallery__item--tall" data-cat="otthon"><img loading="lazy" src="https://images.unsplash.com/photo-1787410992145-7d2bd0518c32?auto=format&fit=crop&w=900&q=75" alt="Dzsungel falkép lépcsőház mellett"><figcaption><b>Dzsungel a lépcsőházban</b><span>Családi ház · 9 m²</span></figcaption></figure>
+      <figure class="gallery__item" data-cat="vendeglatas"><img loading="lazy" src="https://images.unsplash.com/photo-1777807656723-5361321c27ec?auto=format&fit=crop&w=900&q=75" alt="Étterem színes falképpel"><figcaption><b>Bisztró főfal</b><span>Vendéglátás · 14 m²</span></figcaption></figure>
+      <figure class="gallery__item" data-cat="uzlet"><img loading="lazy" src="https://images.unsplash.com/photo-1641652968716-da8db1db5307?auto=format&fit=crop&w=900&q=75" alt="Folyosó falképpel"><figcaption><b>Irodai folyosó</b><span>Iroda · 22 m²</span></figcaption></figure>
+      <figure class="gallery__item gallery__item--wide" data-cat="kulter"><img loading="lazy" src="https://images.unsplash.com/photo-1785675694436-84ed32ed55e7?auto=format&fit=crop&w=1400&q=75" alt="Hosszú kültéri fal színes mintával"><figcaption><b>Kerítésfal</b><span>Kültér · 30 m²</span></figcaption></figure>
+      <figure class="gallery__item" data-cat="otthon"><img loading="lazy" src="https://images.unsplash.com/photo-1780404361412-961f0c287749?auto=format&fit=crop&w=900&q=75" alt="Színes rajzfilmfigurák fehér falon"><figcaption><b>Játékos gyerekszoba</b><span>Otthon · 6 m²</span></figcaption></figure>
+      <figure class="gallery__item gallery__item--tall" data-cat="vendeglatas"><img loading="lazy" src="https://images.unsplash.com/photo-1777983304850-2d39802bdf82?auto=format&fit=crop&w=900&q=75" alt="Étterem tigrises falképpel"><figcaption><b>Tigris a bárpult mögött</b><span>Vendéglátás · 11 m²</span></figcaption></figure>
+      <figure class="gallery__item" data-cat="uzlet"><img loading="lazy" src="https://images.unsplash.com/photo-1767294275895-1a1c39ef53c9?auto=format&fit=crop&w=900&q=75" alt="Nagy színes falkép két lépcső között"><figcaption><b>Közösségi tér</b><span>Üzleti · 18 m²</span></figcaption></figure>
+      <figure class="gallery__item" data-cat="otthon"><img loading="lazy" src="https://images.unsplash.com/photo-1652734853828-24f9c9dceb94?auto=format&fit=crop&w=900&q=75" alt="Konyha nagy festménnyel a falon"><figcaption><b>Konyhai kiemelés</b><span>Otthon · 4 m²</span></figcaption></figure>
+      <figure class="gallery__item" data-cat="kulter"><img loading="lazy" src="https://images.unsplash.com/photo-1765133915262-df0cd0e27764?auto=format&fit=crop&w=900&q=75" alt="Színes absztrakt falkép"><figcaption><b>Absztrakt homlokzat</b><span>Kültér · 25 m²</span></figcaption></figure>
+    </div>
+    <p class="note">A képek illusztrációk (Unsplash). Hamarosan saját munkáinkra cseréljük őket.</p>
+
+    <!-- Time-lapse blokk: a saját videódat a videos/ mappába tedd, és cseréld a src-t -->
+    <div class="timelapse reveal">
+      <div class="timelapse__media">
+        <video id="tlVideo" muted loop playsinline preload="none" poster="https://images.unsplash.com/photo-1773270196886-58a9def31840?auto=format&fit=crop&w=1400&q=75">
+          <!-- <source src="videos/timelapse-01.mp4" type="video/mp4"> -->
+        </video>
+        <button class="timelapse__play" id="tlPlay" aria-label="Time-lapse lejátszása">
+          <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+        </button>
+        <span class="timelapse__tag">Time-lapse · 4 óra → 40 mp</span>
+      </div>
+      <div class="timelapse__text">
+        <p class="eyebrow">Így készül</p>
+        <h3>Nézd meg, ahogy a fal <em>életre kel.</em></h3>
+        <p class="muted">A gép sávról sávra halad, a kép centiméterenként jelenik meg. A helyszínen is végig lehet nézni, és a végeredmény sokszor még a látványtervnél is jobb.</p>
+        <a href="#kapcsolat" class="btn btn--light">Ilyet szeretnék</a>
+      </div>
+    </div>
+
+    <!-- Előtte / utána -->
+    <div class="ba reveal">
+      <div class="ba__text">
+        <p class="eyebrow">Előtte / utána</p>
+        <h3>Ugyanaz a fal, <em>két élet.</em></h3>
+        <p class="muted">Húzd a csúszkát. Egy üres, fehér falból néhány óra alatt a tér legerősebb pontja lesz.</p>
+      </div>
+      <div class="ba__frame" id="ba">
+        <img src="https://images.unsplash.com/photo-1767294275895-1a1c39ef53c9?auto=format&fit=crop&w=1400&q=75" alt="Utána: színes falkép" class="ba__after">
+        <div class="ba__before" id="baBefore"><img src="https://images.unsplash.com/photo-1767294275895-1a1c39ef53c9?auto=format&fit=crop&w=1400&q=75" alt="Előtte: üres fal"></div>
+        <div class="ba__handle" id="baHandle"><span></span></div>
+        <span class="ba__label ba__label--l">Előtte</span><span class="ba__label ba__label--r">Utána</span>
+        <input type="range" min="0" max="100" value="50" class="ba__range" id="baRange" aria-label="Előtte-utána csúszka">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOLYAMAT ============ -->
+<section class="section" id="folyamat">
+  <div class="container">
+    <div class="section__head">
+      <p class="eyebrow reveal">Folyamat</p>
+      <h2 class="reveal">Négy lépés az <em>ötlettől</em> a kész falig.</h2>
+    </div>
+    <ol class="steps">
+      <li class="step reveal">
+        <span class="step__n">1</span>
+        <h3>Ajánlatkérés</h3>
+        <p>Küldj egy fotót a falról, a méreteit és az elképzelésedet. 24 órán belül válaszolunk.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__n">2</span>
+        <h3>Látványterv</h3>
+        <p>A saját grafikádat előkészítjük, vagy együtt megtervezzük. A falra illesztett látványtervet előre megmutatjuk.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__n">3</span>
+        <h3>Nyomtatás a helyszínen</h3>
+        <p>Kb. 1 óra a telepítés, utána a gép dolgozik. Csak egy konnektor és kb. 1 méter szabad hely kell a fal előtt.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__n">4</span>
+        <h3>Kész, azonnal</h3>
+        <p>Az UV-tinta azonnal szilárd, a helyiség rögtön használható. Nincs szag, nincs takarítás utánunk.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ MIÉRT MI / ADATOK ============ -->
+<section class="section section--tint">
+  <div class="container">
+    <div class="specs">
+      <div class="spec reveal"><strong>270<small>cm</small></strong><span>nyomtatható magasság</span></div>
+      <div class="spec reveal"><strong>∞</strong><span>szélesség, sínrendszerrel</span></div>
+      <div class="spec reveal"><strong>1440<small>dpi</small></strong><span>fotóminőségű felbontás</span></div>
+      <div class="spec reveal"><strong>UV</strong><span>tinta, azonnali kötés</span></div>
+    </div>
+    <div class="features">
+      <div class="feature reveal"><span class="feature__icon" aria-hidden="true">◐</span><h3>Fehér alányomás</h3><p>Sötét vagy színes falon is élénk, telt színek.</p></div>
+      <div class="feature reveal"><span class="feature__icon" aria-hidden="true">✦</span><h3>Grafikai segítség</h3><p>Nincs saját képed? Megtervezzük, vagy jogtiszta képet keresünk.</p></div>
+      <div class="feature reveal"><span class="feature__icon" aria-hidden="true">◎</span><h3>Pontos illesztés</h3><p>Ajtók, kapcsolók, ablakok körül is milliméterre pontos.</p></div>
+      <div class="feature reveal"><span class="feature__icon" aria-hidden="true">◇</span><h3>Tiszta munka</h3><p>Nincs festékpermet, letakarás vagy száradási idő.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ÁRAK + KALKULÁTOR ============ -->
+<section class="section" id="arak">
+  <div class="container split split--top">
+    <div class="split__head">
+      <p class="eyebrow reveal">Árak</p>
+      <h2 class="reveal">Átlátható árak, <em>meglepetés nélkül.</em></h2>
+      <p class="muted reveal">Az ár a felülettől, a mérettől és a helyszíntől függ. A kalkulátor irányárat ad, a pontos ajánlatot a fal fotója alapján küldjük.</p>
+      <ul class="pricelist reveal">
+        <li><span>Nyomtatás, 1–5 m²</span><b data-price="tier1"></b></li>
+        <li><span>Nyomtatás, 6–10 m²</span><b data-price="tier2"></b></li>
+        <li><span>10 m² felett</span><b>egyedi ajánlat</b></li>
+        <li><span>Kiszállás és géptelepítés</span><b data-price="setup"></b></li>
+        <li><span>Fehér alányomás (színes falra)</span><b data-price="white"></b></li>
+      </ul>
+      <p class="tiny muted reveal">Az árak az ÁFA-t nem tartalmazzák.</p>
+    </div>
+
+    <form class="calc reveal" id="calc" onsubmit="return false">
+      <h3>Árkalkulátor</h3>
+      <div class="calc__dims">
+        <label>Szélesség (m)<input type="number" id="cW" min="0.5" max="50" step="0.1" value="3"></label>
+        <span class="calc__x">×</span>
+        <label>Magasság (m)<input type="number" id="cH" min="0.3" max="2.7" step="0.1" value="2"></label>
+      </div>
+      <label class="calc__range">Felület: <b id="cArea">6 m²</b>
+        <input type="range" id="cAreaRange" min="1" max="30" step="0.5" value="6">
+      </label>
+      <fieldset class="chips">
+        <legend>A fal színe</legend>
+        <label><input type="radio" name="cWall" value="white" checked><span>Fehér / világos</span></label>
+        <label><input type="radio" name="cWall" value="color"><span>Színes / sötét</span></label>
+      </fieldset>
+      <fieldset class="chips">
+        <legend>Helyszín</legend>
+        <label><input type="radio" name="cLoc" value="bp" checked><span>Budapest</span></label>
+        <label><input type="radio" name="cLoc" value="far"><span>Vidék</span></label>
+      </fieldset>
+      <label class="calc__km" id="cKmWrap" hidden>Távolság Budapesttől (km)<input type="number" id="cKm" min="0" max="400" value="50"></label>
+      <label class="check"><input type="checkbox" id="cDesign"><span>Grafikai tervezést is kérek</span></label>
+      <div class="calc__result">
+        <span>Becsült ár</span>
+        <strong id="cTotal">–</strong>
+        <small id="cNote">+ ÁFA, irányár</small>
+      </div>
+      <a href="#kapcsolat" class="btn btn--block" id="cToForm">Pontos ajánlatot kérek</a>
+    </form>
+  </div>
+</section>
+
+<!-- ============ GYIK ============ -->
+<section class="section section--tint" id="gyik">
+  <div class="container split split--top">
+    <div class="split__head">
+      <p class="eyebrow reveal">GYIK</p>
+      <h2 class="reveal">Gyakori <em>kérdések.</em></h2>
+      <p class="muted reveal">Nem találod a választ? Írj vagy hívj, szívesen segítünk.</p>
+      <a href="#kapcsolat" class="btn btn--ghost reveal">Kérdésem van</a>
+    </div>
+    <div class="faq">
+      <details class="reveal"><summary>Mennyire tartós a nyomat?</summary><p>Beltéren évekig megőrzi a színeit, nem pereg és nem válik le, mert a tinta a fal része lesz. A felület enyhén nedves ruhával tisztítható. Kültéren UV-álló lakkal javasoljuk.</p></details>
+      <details class="reveal"><summary>Milyen falra lehet nyomtatni?</summary><p>Festett falra, vakolatra, téglára, betonra, fára, bútorlapra, üvegre és fémre is. A fal legyen száraz, pormentes és lehetőleg sík. Erősen hullámos vagy málló felület előtt javasoljuk a fal előkészítését.</p></details>
+      <details class="reveal"><summary>Mekkora lehet a kép?</summary><p>A nyomtatható magasság kb. 270 cm, a padlótól kb. 35 cm-től indulva. A szélesség gyakorlatilag korlátlan, a gép sínen halad végig a falon.</p></details>
+      <details class="reveal"><summary>Milyen fájlt küldjek?</summary><p>JPG, PNG, TIFF, PDF, PSD vagy AI formátumot. Jó minőséghez négyzetméterenként legalább kb. 1500×1500 pixeles kép kell. Ha nincs ilyened, segítünk keresni vagy tervezni.</p></details>
+      <details class="reveal"><summary>Mennyi ideig tart?</summary><p>A telepítés kb. 1 óra, a nyomtatás felbontástól függően óránként 1–3 m². Egy átlagos, 5–6 m²-es fal fél nap alatt elkészül.</p></details>
+      <details class="reveal"><summary>Biztonságos a tinta gyerekszobába?</summary><p>Igen. Az UV-tinta kikeményedés után szagtalan és stabil, a helyiség azonnal használható. Nincs oldószeres párolgás, mint festésnél.</p></details>
+      <details class="reveal"><summary>Mit kell előkészítenem?</summary><p>Egy 230 V-os konnektort, és kb. 1 méter szabad helyet a fal előtt. A bútorokat elég kicsit elhúzni, letakarni nem kell semmit.</p></details>
+      <details class="reveal"><summary>Lehet élőben nézni?</summary><p>Persze! Sokan végignézik, ahogy a kép sávonként megjelenik.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KAPCSOLAT / AJÁNLATKÉRÉS ============ -->
+<section class="section section--dark" id="kapcsolat">
+  <div class="container split split--top">
+    <div class="split__head">
+      <p class="eyebrow reveal">Ajánlatkérés</p>
+      <h2 class="reveal">Mutasd a falat, <em>mi megmondjuk</em> mit hozhatunk ki belőle.</h2>
+      <p class="muted reveal">Az ajánlatkérés ingyenes és kötelezettség nélküli. 24 órán belül válaszolunk.</p>
+      <ul class="contact reveal">
+        <li><span>Telefon</span><a href="tel:+36301234567">+36 30 123 4567</a></li>
+        <li><span>E-mail</span><a href="mailto:hello@falkep.hu">hello@falkep.hu</a></li>
+        <li><span>Szolgáltatási terület</span><b>Budapest és országosan</b></li>
+      </ul>
+      <div class="socials reveal">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+        <a href="#" aria-label="TikTok">TikTok</a>
+      </div>
+    </div>
+
+    <!-- Űrlap: a FORM_ENDPOINT-ot a js/main.js tetején állítsd be (pl. Formspree) -->
+    <form class="form reveal" id="quoteForm" novalidate>
+      <div class="form__row">
+        <label>Név*<input name="nev" required autocomplete="name"></label>
+        <label>Telefon*<input name="telefon" type="tel" required autocomplete="tel"></label>
+      </div>
+      <label>E-mail*<input name="email" type="email" required autocomplete="email"></label>
+      <div class="form__row">
+        <label>Település<input name="telepules" autocomplete="address-level2"></label>
+        <label>Felület
+          <select name="felulet">
+            <option>Festett fal</option><option>Tégla</option><option>Beton</option><option>Fa / bútorlap</option><option>Üveg</option><option>Fém</option><option>Nem tudom</option>
+          </select>
+        </label>
+      </div>
+      <div class="form__row">
+        <label>Szélesség (m)<input name="szelesseg" id="fW" type="number" step="0.1" min="0"></label>
+        <label>Magasság (m)<input name="magassag" id="fH" type="number" step="0.1" min="0"></label>
+      </div>
+      <fieldset class="chips">
+        <legend>Van már grafikád?</legend>
+        <label><input type="radio" name="grafika" value="van" checked><span>Igen, van</span></label>
+        <label><input type="radio" name="grafika" value="tervezni kell"><span>Tervezzétek meg</span></label>
+        <label><input type="radio" name="grafika" value="bizonytalan"><span>Még nem tudom</span></label>
+      </fieldset>
+      <label>Mesélj az elképzelésedről<textarea name="uzenet" rows="4" placeholder="Pl. gyerekszoba, dzsungeles téma, kb. 3×2,5 m-es fal…"></textarea></label>
+      <label>Honnan hallottál rólunk?
+        <select name="forras"><option value="">Válassz…</option><option>Google</option><option>Instagram</option><option>Facebook</option><option>TikTok</option><option>Ismerős ajánlotta</option><option>Egyéb</option></select>
+      </label>
+      <label class="check"><input type="checkbox" name="adatkezeles" required><span>Elfogadom az <a href="#">adatkezelési tájékoztatót</a>.*</span></label>
+      <button class="btn btn--block" type="submit">Ajánlatot kérek</button>
+      <p class="form__msg" id="formMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ LÁBLÉC ============ -->
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <a href="#top" class="logo logo--light"><span class="logo__mark" aria-hidden="true"><i></i><i></i><i></i></span>FALKÉP</a>
+      <p class="muted">Falnyomtatás közvetlenül a falra.<br>Egyedi grafika, fotó, logó, bármilyen felületen.</p>
+    </div>
+    <nav aria-label="Lábléc navigáció">
+      <a href="#szolgaltatasok">Szolgáltatások</a><a href="#munkaink">Munkáink</a><a href="#folyamat">Folyamat</a><a href="#arak">Árak</a><a href="#gyik">GYIK</a><a href="#kapcsolat">Kapcsolat</a>
+    </nav>
+    <div class="footer__legal">
+      <a href="#">Adatkezelési tájékoztató</a><a href="#">Impresszum</a>
+      <span>© <span id="year">2026</span> FALKÉP</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lightbox__close" aria-label="Bezárás">×</button>
+  <button class="lightbox__nav lightbox__nav--prev" aria-label="Előző">‹</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="lightbox__nav lightbox__nav--next" aria-label="Következő">›</button>
+</div>
+
+<a href="#kapcsolat" class="fab" aria-label="Ajánlatkérés">Ajánlatkérés</a>
+
+<script src="js/main.js"></script>
+</body>
+</html>
