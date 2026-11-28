@@ -7,7 +7,7 @@
   <meta name="description" content="Egyedi grafika, fotó vagy logó közvetlenül a falra nyomtatva. UV-tintás falnyomtatás otthonokba, irodákba, éttermekbe – gyorsan, tisztán, tartósan.">
   <meta property="og:title" content="FALKÉP – Falnyomtatás közvetlenül a falra">
   <meta property="og:description" content="Egyedi grafika, fotó vagy logó közvetlenül a falra nyomtatva – órák alatt, festői pontossággal.">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1787410992145-7d2bd0518c32?auto=format&fit=crop&w=1200&q=80">
+  <meta property="og:image" content="https://nitrojunkie69.github.io/falkep-weboldal/images/madar-falkep.jpg">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23111'/><rect x='7' y='8' width='4' height='16' fill='%2300b8d9'/><rect x='14' y='8' width='4' height='16' fill='%23e6007e'/><rect x='21' y='8' width='4' height='16' fill='%23ffd400'/></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -62,9 +62,9 @@
     <!-- Látványelem: a "nyomtatófej" végigfut a képen, és színesre nyomtatja -->
     <div class="hero__visual reveal">
       <div class="printframe" id="printframe">
-        <img src="https://images.unsplash.com/photo-1787410992145-7d2bd0518c32?auto=format&fit=crop&w=1200&q=80" alt="Dzsungel motívumú falkép egy lépcsőház falán" class="printframe__base">
+        <img src="images/madar-falkep.jpg" alt="Kolibri motívumú falnyomat, közvetlenül a falra nyomtatva" class="printframe__base">
         <div class="printframe__ink">
-          <img src="https://images.unsplash.com/photo-1787410992145-7d2bd0518c32?auto=format&fit=crop&w=1200&q=80" alt="" aria-hidden="true">
+          <img src="images/madar-falkep.jpg" alt="" aria-hidden="true">
         </div>
         <div class="printframe__head" aria-hidden="true"><span></span></div>
         <div class="printframe__badge"><span class="dot"></span> Nyomtatás folyamatban… <b id="printPct">0%</b></div>
@@ -76,6 +76,20 @@
     <div class="marquee__track">
       <span>Nappalik</span><span>Irodák</span><span>Éttermek</span><span>Gyerekszobák</span><span>Hotelek</span><span>Üzletek</span><span>Edzőtermek</span><span>Iskolák</span><span>Logófalak</span><span>Homlokzatok</span>
       <span>Nappalik</span><span>Irodák</span><span>Éttermek</span><span>Gyerekszobák</span><span>Hotelek</span><span>Üzletek</span><span>Edzőtermek</span><span>Iskolák</span><span>Logófalak</span><span>Homlokzatok</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VIDEÓSÁV: UV közeli ============ -->
+<section class="reel" aria-label="A nyomtatófej közelről">
+  <video class="autoplay" muted loop playsinline preload="metadata" poster="videos/uv-kozeli.jpg">
+    <source src="videos/uv-kozeli.mp4" type="video/mp4">
+  </video>
+  <div class="reel__overlay">
+    <div class="container reel__inner">
+      <p class="eyebrow reveal">Közelről</p>
+      <h2 class="reveal">UV-fény. <em>Azonnali kötés.</em></h2>
+      <p class="reveal">A nyomtatófej mögött futó UV-lámpa egy pillanat alatt megszilárdítja a tintát. Nem folyik meg, nem kell száradásra várni, és a kép minden pikkelye éles marad.</p>
     </div>
   </div>
 </section>
@@ -157,7 +171,7 @@
       <figure class="surface reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1604147706283-d7119b5b822c?auto=format&fit=crop&w=600&q=70" alt="Festett vakolt fal"><figcaption>Festett fal &amp; vakolat</figcaption></figure>
       <figure class="surface reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1495578942200-c5f5d2137def?auto=format&fit=crop&w=600&q=70" alt="Téglafal"><figcaption>Tégla</figcaption></figure>
       <figure class="surface reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1762087483788-08334b128216?auto=format&fit=crop&w=600&q=70" alt="Betonfal"><figcaption>Beton</figcaption></figure>
-      <figure class="surface reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1768591189203-8c05a55a36f5?auto=format&fit=crop&w=600&q=70" alt="Fafelület"><figcaption>Fa &amp; bútorlap</figcaption></figure>
+      <figure class="surface reveal"><img loading="lazy" src="images/fa-tabla.jpg" alt="Fatábla nyomtatás előtt"><figcaption>Fa &amp; bútorlap</figcaption></figure>
       <figure class="surface reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1584384689201-e0bcbe2c7f1d?auto=format&fit=crop&w=600&q=70" alt="Üvegfelület"><figcaption>Üveg &amp; tükör</figcaption></figure>
       <figure class="surface reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1766340744738-0c3355ea9879?auto=format&fit=crop&w=600&q=70" alt="Fémfelület"><figcaption>Fém</figcaption></figure>
     </div>
@@ -174,60 +188,70 @@
       </div>
       <div class="filters reveal" role="tablist" aria-label="Munkák szűrése">
         <button class="filter is-active" data-filter="all">Összes</button>
-        <button class="filter" data-filter="otthon">Otthon</button>
-        <button class="filter" data-filter="uzlet">Üzleti</button>
-        <button class="filter" data-filter="vendeglatas">Vendéglátás</button>
-        <button class="filter" data-filter="kulter">Kültér</button>
+        <button class="filter" data-filter="fal">Falra</button>
+        <button class="filter" data-filter="fa">Fára &amp; bútorra</button>
+        <button class="filter" data-filter="inspiracio">Inspiráció</button>
       </div>
     </div>
 
-    <!-- Saját képeidet ide cseréld: src = images/munka-01.jpg stb. -->
+    <!-- Saját munkák: images/ mappa. Új képnél másold le egy <figure> sort. -->
     <div class="gallery" id="gallery">
-      <figure class="gallery__item gallery__item--tall" data-cat="otthon"><img loading="lazy" src="https://images.unsplash.com/photo-1787410992145-7d2bd0518c32?auto=format&fit=crop&w=900&q=75" alt="Dzsungel falkép lépcsőház mellett"><figcaption><b>Dzsungel a lépcsőházban</b><span>Családi ház · 9 m²</span></figcaption></figure>
-      <figure class="gallery__item" data-cat="vendeglatas"><img loading="lazy" src="https://images.unsplash.com/photo-1777807656723-5361321c27ec?auto=format&fit=crop&w=900&q=75" alt="Étterem színes falképpel"><figcaption><b>Bisztró főfal</b><span>Vendéglátás · 14 m²</span></figcaption></figure>
-      <figure class="gallery__item" data-cat="uzlet"><img loading="lazy" src="https://images.unsplash.com/photo-1641652968716-da8db1db5307?auto=format&fit=crop&w=900&q=75" alt="Folyosó falképpel"><figcaption><b>Irodai folyosó</b><span>Iroda · 22 m²</span></figcaption></figure>
-      <figure class="gallery__item gallery__item--wide" data-cat="kulter"><img loading="lazy" src="https://images.unsplash.com/photo-1785675694436-84ed32ed55e7?auto=format&fit=crop&w=1400&q=75" alt="Hosszú kültéri fal színes mintával"><figcaption><b>Kerítésfal</b><span>Kültér · 30 m²</span></figcaption></figure>
-      <figure class="gallery__item" data-cat="otthon"><img loading="lazy" src="https://images.unsplash.com/photo-1780404361412-961f0c287749?auto=format&fit=crop&w=900&q=75" alt="Színes rajzfilmfigurák fehér falon"><figcaption><b>Játékos gyerekszoba</b><span>Otthon · 6 m²</span></figcaption></figure>
-      <figure class="gallery__item gallery__item--tall" data-cat="vendeglatas"><img loading="lazy" src="https://images.unsplash.com/photo-1777983304850-2d39802bdf82?auto=format&fit=crop&w=900&q=75" alt="Étterem tigrises falképpel"><figcaption><b>Tigris a bárpult mögött</b><span>Vendéglátás · 11 m²</span></figcaption></figure>
-      <figure class="gallery__item" data-cat="uzlet"><img loading="lazy" src="https://images.unsplash.com/photo-1767294275895-1a1c39ef53c9?auto=format&fit=crop&w=900&q=75" alt="Nagy színes falkép két lépcső között"><figcaption><b>Közösségi tér</b><span>Üzleti · 18 m²</span></figcaption></figure>
-      <figure class="gallery__item" data-cat="otthon"><img loading="lazy" src="https://images.unsplash.com/photo-1652734853828-24f9c9dceb94?auto=format&fit=crop&w=900&q=75" alt="Konyha nagy festménnyel a falon"><figcaption><b>Konyhai kiemelés</b><span>Otthon · 4 m²</span></figcaption></figure>
-      <figure class="gallery__item" data-cat="kulter"><img loading="lazy" src="https://images.unsplash.com/photo-1765133915262-df0cd0e27764?auto=format&fit=crop&w=900&q=75" alt="Színes absztrakt falkép"><figcaption><b>Absztrakt homlokzat</b><span>Kültér · 25 m²</span></figcaption></figure>
+      <figure class="gallery__item gallery__item--tall" data-cat="fal"><img loading="lazy" src="images/madar-falkep.jpg" alt="Kolibri közeli képe falra nyomtatva"><figcaption><b>Kolibri közelről</b><span>Falnyomat · festett fal</span></figcaption></figure>
+      <figure class="gallery__item gallery__item--wide" data-cat="fal"><img loading="lazy" src="images/feketelyuk.jpg" alt="Fekete lyuk motívum fehér falon"><figcaption><b>Fekete lyuk</b><span>Falnyomat · festett fal</span></figcaption></figure>
+      <figure class="gallery__item gallery__item--tall" data-cat="fa"><img loading="lazy" src="images/szines-panel.jpg" alt="Színörvény mintás nyomtatott panel"><figcaption><b>Színörvény panel</b><span>Bútorlap</span></figcaption></figure>
+      <figure class="gallery__item" data-cat="fa"><img loading="lazy" src="images/szines-tabla.jpg" alt="Színes absztrakt nyomat fatáblán"><figcaption><b>Absztrakt tábla</b><span>Fatábla</span></figcaption></figure>
+      <figure class="gallery__item gallery__item--tall" data-cat="fal"><img loading="lazy" src="images/film-falkep.jpg" alt="Filmkocka motívumú falnyomat"><figcaption><b>Filmkocka</b><span>Falnyomat</span></figcaption></figure>
+      <figure class="gallery__item gallery__item--wide" data-cat="fa"><img loading="lazy" src="images/butor-4.jpg" alt="Teljes felületén nyomtatott polcos bútor"><figcaption><b>Egyedi polc, körbenyomva</b><span>Bútor</span></figcaption></figure>
+      <figure class="gallery__item" data-cat="fa"><img loading="lazy" src="images/kaleidoszkop.jpg" alt="Kaleidoszkóp mintás nyomtatott panelek"><figcaption><b>Kaleidoszkóp</b><span>Bútorlap</span></figcaption></figure>
+      <figure class="gallery__item" data-cat="inspiracio" data-badge="Inspiráció"><img loading="lazy" src="https://images.unsplash.com/photo-1777807656723-5361321c27ec?auto=format&fit=crop&w=900&q=75" alt="Étterem színes falképpel"><figcaption><b>Étterem főfal</b><span>Ötlet vendéglátóhelyre</span></figcaption></figure>
+      <figure class="gallery__item gallery__item--tall" data-cat="inspiracio" data-badge="Inspiráció"><img loading="lazy" src="https://images.unsplash.com/photo-1787410992145-7d2bd0518c32?auto=format&fit=crop&w=900&q=75" alt="Dzsungel falkép lépcsőház mellett"><figcaption><b>Dzsungel a lépcsőházban</b><span>Ötlet otthonra</span></figcaption></figure>
+      <figure class="gallery__item" data-cat="inspiracio" data-badge="Inspiráció"><img loading="lazy" src="https://images.unsplash.com/photo-1780404361412-961f0c287749?auto=format&fit=crop&w=900&q=75" alt="Színes rajzfilmfigurák fehér falon"><figcaption><b>Játékos gyerekszoba</b><span>Ötlet gyerekszobába</span></figcaption></figure>
+      <figure class="gallery__item gallery__item--wide" data-cat="inspiracio" data-badge="Inspiráció"><img loading="lazy" src="https://images.unsplash.com/photo-1641652968716-da8db1db5307?auto=format&fit=crop&w=1400&q=75" alt="Folyosó falképpel"><figcaption><b>Irodai folyosó</b><span>Ötlet irodába</span></figcaption></figure>
     </div>
-    <p class="note">A képek illusztrációk (Unsplash). Hamarosan saját munkáinkra cseréljük őket.</p>
+    <p class="note">Az „Inspiráció” jelölésű képek illusztrációk (Unsplash), a többi saját munkánk.</p>
 
-    <!-- Time-lapse blokk: a saját videódat a videos/ mappába tedd, és cseréld a src-t -->
-    <div class="timelapse reveal">
-      <div class="timelapse__media">
-        <video id="tlVideo" muted loop playsinline preload="none" poster="https://images.unsplash.com/photo-1773270196886-58a9def31840?auto=format&fit=crop&w=1400&q=75">
-          <!-- <source src="videos/timelapse-01.mp4" type="video/mp4"> -->
-        </video>
-        <button class="timelapse__play" id="tlPlay" aria-label="Time-lapse lejátszása">
-          <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
-        </button>
-        <span class="timelapse__tag">Time-lapse · 4 óra → 40 mp</span>
-      </div>
-      <div class="timelapse__text">
-        <p class="eyebrow">Így készül</p>
+    <!-- Time-lapse videók (videos/ mappa) – görgetéskor maguktól indulnak, némítva -->
+    <div class="tl">
+      <div class="tl__text reveal">
+        <p class="eyebrow">Time-lapse</p>
         <h3>Nézd meg, ahogy a fal <em>életre kel.</em></h3>
-        <p class="muted">A gép sávról sávra halad, a kép centiméterenként jelenik meg. A helyszínen is végig lehet nézni, és a végeredmény sokszor még a látványtervnél is jobb.</p>
+        <p class="muted">A gép sávról sávra halad, a kép centiméterenként jelenik meg. A helyszínen is végig lehet nézni.</p>
         <a href="#kapcsolat" class="btn btn--light">Ilyet szeretnék</a>
       </div>
+      <figure class="tl__video tl__video--portrait reveal">
+        <video class="autoplay" muted loop playsinline preload="metadata" poster="videos/timelapse-feketelyuk.jpg">
+          <source src="videos/timelapse-feketelyuk.mp4" type="video/mp4">
+        </video>
+        <figcaption>Fekete lyuk · falra</figcaption>
+      </figure>
+      <figure class="tl__video tl__video--landscape reveal">
+        <video class="autoplay" muted loop playsinline preload="metadata" poster="videos/timelapse-tabla.jpg">
+          <source src="videos/timelapse-tabla.mp4" type="video/mp4">
+        </video>
+        <figcaption>Színörvény · fatáblára</figcaption>
+      </figure>
     </div>
+  </div>
+</section>
 
-    <!-- Előtte / utána -->
-    <div class="ba reveal">
-      <div class="ba__text">
-        <p class="eyebrow">Előtte / utána</p>
-        <h3>Ugyanaz a fal, <em>két élet.</em></h3>
-        <p class="muted">Húzd a csúszkát. Egy üres, fehér falból néhány óra alatt a tér legerősebb pontja lesz.</p>
-      </div>
-      <div class="ba__frame" id="ba">
-        <img src="https://images.unsplash.com/photo-1767294275895-1a1c39ef53c9?auto=format&fit=crop&w=1400&q=75" alt="Utána: színes falkép" class="ba__after">
-        <div class="ba__before" id="baBefore"><img src="https://images.unsplash.com/photo-1767294275895-1a1c39ef53c9?auto=format&fit=crop&w=1400&q=75" alt="Előtte: üres fal"></div>
-        <div class="ba__handle" id="baHandle"><span></span></div>
-        <span class="ba__label ba__label--l">Előtte</span><span class="ba__label ba__label--r">Utána</span>
-        <input type="range" min="0" max="100" value="50" class="ba__range" id="baRange" aria-label="Előtte-utána csúszka">
-      </div>
+<!-- ============ BÚTOR ============ -->
+<section class="section" id="butor">
+  <div class="container furniture">
+    <div class="furniture__text">
+      <p class="eyebrow reveal">Nem csak falra</p>
+      <h2 class="reveal">Bútorra is <em>nyomtatunk.</em></h2>
+      <p class="muted reveal">Polc, szekrény, asztallap, ajtó vagy pult: a gép fára és bútorlapra is nyomtat, akár a bútor minden oldalát körbe. Egy unalmas darabból így egyedi dizájnbútor lesz, ilyen nincs még egy.</p>
+      <ul class="ticks reveal">
+        <li>Fa, MDF, bútorlap, OSB</li>
+        <li>Saját vagy általunk tervezett minta</li>
+        <li>Kopásálló, tisztítható felület</li>
+      </ul>
+      <a href="#kapcsolat" class="btn reveal">Bútort hoznék</a>
+    </div>
+    <div class="furniture__collage">
+      <img class="reveal" loading="lazy" src="images/butor-1.jpg" alt="Színes mintával nyomtatott polcos bútor felülről">
+      <img class="reveal" loading="lazy" src="images/butor-2.jpg" alt="Nyomtatott bútor oldalnézetből">
+      <img class="reveal" loading="lazy" src="images/butor-3.jpg" alt="Nyomtatott bútor teteje és oldala">
     </div>
   </div>
 </section>
@@ -261,6 +285,11 @@
         <p>Az UV-tinta azonnal szilárd, a helyiség rögtön használható. Nincs szag, nincs takarítás utánunk.</p>
       </li>
     </ol>
+    <div class="strip">
+      <figure class="reveal"><img loading="lazy" src="images/gep.jpg" alt="A falnyomtató gép a fal előtt felállítva"><figcaption><span>01</span> Telepítés, kb. 1 óra</figcaption></figure>
+      <figure class="reveal"><img loading="lazy" src="images/nyomtatas-kozben.jpg" alt="Nyomtatás közben, a kép félig kész"><figcaption><span>02</span> Nyomtatás sávról sávra</figcaption></figure>
+      <figure class="reveal"><img loading="lazy" src="images/gep-feketelyuk.jpg" alt="Kész falnyomat a gép mellett"><figcaption><span>03</span> Kész, azonnal használható</figcaption></figure>
+    </div>
   </div>
 </section>
 

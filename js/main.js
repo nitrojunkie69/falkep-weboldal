@@ -115,16 +115,17 @@ addEventListener("keydown", e => {
   if (e.key === "ArrowRight") showLb(lbIndex + 1);
 });
 
-/* ---------- Time-lapse videó ---------- */
+/* ---------- Videók: csak akkor játszanak, ha látszanak ---------- */
 (() => {
-  const v = $("#tlVideo"), btn = $("#tlPlay"), wrap = $(".timelapse");
-  btn.addEventListener("click", () => {
-    if (!v.querySelector("source")) {
-      $(".timelapse__tag").textContent = "Time-lapse videó hamarosan";
-      return;
-    }
-    v.play(); wrap.classList.add("is-playing"); v.controls = true;
-  });
+  const vids = $$("video.autoplay");
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const vio = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      const v = e.target;
+      if (e.isIntersecting) v.play().catch(() => {}); else v.pause();
+    });
+  }, { threshold: .25 });
+  vids.forEach(v => vio.observe(v));
 })();
 
 /* ---------- Előtte / utána csúszka ---------- */
